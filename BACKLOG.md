@@ -56,6 +56,22 @@ Open tasks at the top, dated log of done/notable changes below. Newest first.
 
 ## Log
 
+### 2026-12-11
+
+#### `libfranka` + `franka_robot_state_broadcaster` moved to GitHub
+- **Problem:** 
+      - Switch public repos to `https://` in `config/workspace.yaml`** — 12 DFKI-SAIROL repos are
+      already public but cloned over SSH, so outside contributors are blocked by transport, not
+      permissions.
+
+      - Make `libfranka` + `franka_robot_state_broadcaster` actually public** — moved to
+      `DFKI-SAIROL` on GitHub 2026-08-27, but anonymous https is still denied, so they remain the
+      only private deps and still gate *every* profile
+      (`workspace.py repos --profile minimal --visibility private`). Flip visibility, then set
+      `visibility: public` and switch their urls to https in `config/workspace.yaml`.
+- **Solution:** Changed franka_meta_quest to public and chnaged the URL#s and visibaliaty of all repos in config/workspace.yaml
+
+
 ### 2026-11-23
 
 #### `run_robot.sh` without tmux left the nodes running on stop
