@@ -9,12 +9,12 @@ Open tasks at the top, dated log of done/notable changes below. Newest first.
       CMake caches with `envs/default` paths. `test` already uses the
       `[{task=..., environment="humble"}]` form. Binding `build` the same way would fix the footgun
       but pin the workspace to `humble`; decide how `jazzy` should be built first.
-- [ ] **Make `libfranka` + `franka_robot_state_broadcaster` actually public** — moved to
+- [x] **Make `libfranka` + `franka_robot_state_broadcaster` actually public** — moved to
       `DFKI-SAIROL` on GitHub 2026-08-27, but anonymous https is still denied, so they remain the
       only private deps and still gate *every* profile
       (`workspace.py repos --profile minimal --visibility private`). Flip visibility, then set
       `visibility: public` and switch their urls to https in `config/workspace.yaml`.
-- [ ] **Switch public repos to `https://` in `config/workspace.yaml`** — 12 DFKI-SAIROL repos are
+- [x] **Switch public repos to `https://` in `config/workspace.yaml`** — 12 DFKI-SAIROL repos are
       already public but cloned over SSH, so outside contributors are blocked by transport, not
       permissions.
 - [ ] **Remove `zed_rig_aggregator_node` from `franka_py`** — the launch references are gone from
